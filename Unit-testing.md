@@ -1,5 +1,3 @@
-# Unit testing
-
 Testing an element extending `AbstractElement` is fairly simple.
 To properly test your XML-structures, you SHOULD add `testMarshalling` and testUnmarshalling` (*):
 
