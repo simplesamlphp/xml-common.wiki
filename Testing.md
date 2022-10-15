@@ -1,5 +1,13 @@
+# Unit testing
+
 Testing an element extending `AbstractElement` is fairly simple.
-To properly test your XML-structures, you must `testMarshalling` and testUnmarshalling` (*):
+To properly test your XML-structures, you SHOULD add `testMarshalling` and testUnmarshalling` (*):
+
+(*):  `Marshalling` SHOULD use all the `setter` methods and `Unmarshalling` SHOULD use all the `getter` methods in a class.
+      Both tests should use a pre-defined xml-file set in the `xmlRepresentation` property, _and_ a reference to the fully
+      qualified class name set in the `testedClass` property.
+
+## Mandatory
 
 - `testMarshalling`:
 
@@ -23,13 +31,10 @@ To properly test your XML-structures, you must `testMarshalling` and testUnmarsh
         );
 ```
 
-(*):  `Marshalling` SHOULD use all the `setter` methods and `Unmarshalling` SHOULD use all the `getter` methods in a class.
-      Both tests should use a pre-defined xml-file set in the `xmlRepresentation` property, _and_ a reference to the fully
-      qualified class name set in the `testedClass` property.
-
 - Additional tests should be added to cover 'missing required' during `Marshalling`, same for 'missing required' during `Unmarshalling`.
 
-- Elements that could render into an empty element SHOULD implement `isEmptyElement()` and should have a unit test to cover it.
+- Elements that _COULD_ render into an empty element SHOULD implement `isEmptyElement()` and should have a unit tests to cover for
+  both `Marshalling` and `Unmarshalling`.
 
 - `SerializableElementTestTrait`:
 
