@@ -1,9 +1,9 @@
-## Generic
+# Generic
 
 All projects within the SimpleSAMLphp namespace follow PSR-12 coding style.
 We also use `phpunit`, `psalm`, `phpcs` and `scrutinizer` for code quality and `codecov` for code coverage.
 
-## unit testing
+# unit testing
 
 Testing an element extending `AbstractElement` is fairly simple.
 To properly test your XML-structures, you SHOULD add `testMarshalling` and testUnmarshalling` (*):
@@ -12,7 +12,7 @@ To properly test your XML-structures, you SHOULD add `testMarshalling` and testU
       Both tests should use a pre-defined xml-file set in the `xmlRepresentation` property, _and_ a reference to the fully
       qualified class name set in the `testedClass` property.
 
-### Mandatory
+# Mandatory
 
 - `testMarshalling`:
 
